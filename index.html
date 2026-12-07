@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Reserve a simulated visit to NØIR, a fictional premium virtual reality destination. Three worlds. Infinite possibilities.">
+  <title>NØIR — Beyond Reality</title>
+  <link rel="icon" href="assets/images/noir-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="NØIR home">NØIR<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#worlds">Dimensions</a>
+      <a href="#venue">The venue</a>
+      <a class="nav-cta" href="#reserve">Reserve access <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/images/hero-noir.jpg" alt="Illuminated circular portal at the entrance to NØIR">
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">A physical destination for extraordinary worlds</p>
+        <h1 id="hero-title">Beyond<br><em>reality.</em></h1>
+        <p class="hero-intro">Step through the portal. Find yourself somewhere impossible.</p>
+        <a class="button button-light" href="#worlds">Explore the dimensions <span aria-hidden="true">↓</span></a>
+      </div>
+      <p class="hero-index">NØIR / IMMERSIVE EXPERIENCES / 01—03</p>
+    </section>
+
+    <section class="intro section-wrap">
+      <p class="eyebrow">The experience</p>
+      <div class="intro-grid">
+        <h2>Three worlds.<br><em>Infinite possibilities.</em></h2>
+        <p>NØIR is a fictional, in-person virtual reality destination. Arrive at the venue, check in, get fitted with prepared equipment, and enter a dedicated room made for exploring beyond the ordinary.</p>
+      </div>
+    </section>
+
+    <section class="worlds section-wrap" id="worlds" aria-labelledby="worlds-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Choose your dimension</p><h2 id="worlds-title">The collection</h2></div>
+        <p>Each world has a different atmosphere and a guest limit, so every visit feels considered.</p>
+      </div>
+      <div class="world-grid">
+        <article class="world-card">
+          <img src="assets/images/dimension-void.jpg" alt="A monumental circular portal in an endless reflective dark space" loading="lazy">
+          <div class="world-meta"><span>Dimension 001</span><span>Up to 2 guests</span></div>
+          <h3>The Void</h3><p>An endless monochrome universe of stillness, scale, and surreal geometry.</p>
+          <a href="#reserve" data-select-world="The Void">Reserve this world <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="world-card">
+          <img src="assets/images/dimension-eclipse.jpg" alt="A vast eclipsed sun over a dramatic planetary landscape" loading="lazy">
+          <div class="world-meta"><span>Dimension 002</span><span>Up to 4 guests</span></div>
+          <h3>Eclipse</h3><p>Move through a celestial landscape suspended between darkness and light.</p>
+          <a href="#reserve" data-select-world="Eclipse">Reserve this world <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="world-card">
+          <img src="assets/images/dimension-obsidian.jpg" alt="Impossible black architectural forms rising through a digital city" loading="lazy">
+          <div class="world-meta"><span>Dimension 003</span><span>Up to 6 guests</span></div>
+          <h3>Obsidian</h3><p>Discover an advanced civilization built from impossible structures.</p>
+          <a href="#reserve" data-select-world="Obsidian">Reserve this world <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="venue" id="venue" aria-labelledby="venue-title">
+      <div class="venue-photo"><img src="assets/images/noir-reception.jpg" alt="The NØIR reception and digital check-in area" loading="lazy"></div>
+      <div class="venue-copy">
+        <p class="eyebrow">Inside NØIR</p><h2 id="venue-title">Made for the<br><em>moment before.</em></h2>
+        <p>From the first check-in to the final headset return, every step is designed to make arrival feel like part of the experience.</p>
+        <ul class="facility-list">
+          <li><span>01</span> Premium reception &amp; digital check-in</li>
+          <li><span>02</span> Briefing and equipment preparation</li>
+          <li><span>03</span> Private immersive experience chambers</li>
+          <li><span>04</span> Sanitation stations &amp; premium waiting lounge</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="arrival section-wrap" aria-labelledby="arrival-title">
+      <div class="arrival-copy"><p class="eyebrow">A destination you can visit</p><h2 id="arrival-title">The portal<br><em>is a real place.</em></h2><p>Begin at the NØIR entrance, check in at reception, and follow your host into the experience. The digital worlds are fictional; the arrival flow is designed around a real, guided venue visit.</p></div>
+      <img src="assets/images/noir-exterior.jpg" alt="Contemporary black glass exterior of the NØIR entertainment venue" loading="lazy">
+    </section>
+
+    <section class="visit section-wrap" aria-labelledby="visit-title">
+      <div class="section-heading"><div><p class="eyebrow">Your visit, in four steps</p><h2 id="visit-title">From arrival to elsewhere</h2></div><p>A clear, guided visit keeps the technology simple and the experience immersive.</p></div>
+      <div class="visit-steps">
+        <article><span>01 / ARRIVE</span><h3>Check in</h3><p>Show your digital access pass at the reception terminal.</p></article>
+        <article><span>02 / PREPARE</span><h3>Get equipped</h3><p>Meet the host, get a short safety briefing, and use prepared equipment.</p></article>
+        <article><span>03 / ENTER</span><h3>Choose your world</h3><p>Step into a private chamber and begin your selected dimension.</p></article>
+        <article><span>04 / RETURN</span><h3>Come back slowly</h3><p>Return your equipment at the sanitation station and relax in the lounge.</p></article>
+      </div>
+    </section>
+
+    <section class="visitor" aria-labelledby="visitor-title">
+      <img src="assets/images/visitor-experience.jpg" alt="Two adult visitors enjoying a VR session with headsets and wireless controllers" loading="lazy">
+      <div class="visitor-shade"></div>
+      <div class="visitor-copy"><p class="eyebrow">Together, somewhere else</p><h2 id="visitor-title">Share the<br><em>unknown.</em></h2><p>Bring your people. The host will help your group get ready before the chamber door closes and another world opens.</p></div>
+    </section>
+
+    <section class="equipment">
+      <div class="equipment-copy"><p class="eyebrow">Prepared for immersion</p><h2>Technology,<br><em>quietly considered.</em></h2><p>Modern standalone headsets, wireless controllers, carefully prepared play areas, and spatial audio make the worlds feel close. Equipment shown is a visual reference for this fictional concept; NØIR is not affiliated with any hardware maker.</p><ul class="equipment-points"><li>Wireless headsets &amp; motion controllers</li><li>Dedicated play areas with clear safety boundaries</li><li>Charging, cleaning &amp; sanitation stations</li></ul></div>
+      <div class="equipment-image"><img src="assets/images/vr-headset.jpg" alt="A modern commercial VR headset and wireless controllers on a black pedestal" loading="lazy"></div>
+    </section>
+
+    <section class="venue-details section-wrap" aria-label="Venue facilities">
+      <figure><img src="assets/images/vr-chamber.jpg" alt="Private VR chamber with a marked play area" loading="lazy"><figcaption>Private experience chamber</figcaption></figure>
+      <figure><img src="assets/images/equipment-station.jpg" alt="Prepared headsets and controllers on a charging station" loading="lazy"><figcaption>Equipment preparation &amp; sanitation</figcaption></figure>
+      <figure><img src="assets/images/noir-lounge.jpg" alt="A quiet monochrome waiting lounge" loading="lazy"><figcaption>Premium waiting lounge</figcaption></figure>
+    </section>
+
+    <section class="reserve section-wrap" id="reserve" aria-labelledby="reserve-title">
+      <div class="reserve-intro"><p class="eyebrow">Begin your visit</p><h2 id="reserve-title">Reserve<br><em>access.</em></h2><p>Choose a world and a session. This academic demonstration creates a simulated access pass; it does not make a real booking.</p><p class="capacity-note" id="worldLimit" aria-live="polite">Select a world to view its guest limit.</p></div>
+      <div class="form-panel">
+        <form id="reservationForm">
+          <div class="form-grid">
+            <div class="field field-wide"><label for="fullName">Full name</label><input id="fullName" name="fullName" type="text" autocomplete="name" placeholder="Your name" required></div>
+            <div class="field field-wide"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+            <div class="field"><label for="world">Virtual world</label><select id="world" name="world" required><option value="">Select a dimension</option><option value="The Void">The Void — up to 2</option><option value="Eclipse">Eclipse — up to 4</option><option value="Obsidian">Obsidian — up to 6</option></select></div>
+            <div class="field"><label for="guests">Number of guests</label><input id="guests" name="guests" type="number" min="1" step="1" value="1" required></div>
+            <div class="field"><label for="date">Session date</label><input id="date" name="date" type="date" required></div>
+            <div class="field"><label for="time">Session time</label><select id="time" name="time" required><option value="">Select a time</option><option>10:00 AM</option><option>1:00 PM</option><option>4:00 PM</option><option>7:00 PM</option></select></div>
+          </div>
+          <p class="form-error" id="errorMessage" role="alert" hidden></p>
+          <button class="button button-light submit-button" type="submit">Unlock your experience <span aria-hidden="true">↗</span></button>
+          <p class="form-footnote">A front-end reservation simulation for Web Programming Laboratory Activity 3.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="confirmation section-wrap" id="confirmation" aria-labelledby="pass-title" hidden>
+      <div class="pass-heading"><p class="eyebrow">Reservation simulation</p><h2 id="pass-title">Access <em>granted.</em></h2><p>Your details are ready. Present this demonstration pass when describing the concept.</p></div>
+      <article class="access-pass">
+        <div class="pass-top"><span class="brand">NØIR<span>.</span></span><span class="pass-status">ACCESS GRANTED</span></div>
+        <div class="pass-main"><p>VISITOR</p><h3 id="passName"></h3><div class="pass-details"><div><span>DIMENSION</span><strong id="passWorld"></strong></div><div><span>DATE</span><strong id="passDate"></strong></div><div><span>SESSION</span><strong id="passTime"></strong></div><div><span>GUESTS</span><strong id="passGuests"></strong></div></div></div>
+        <div class="pass-bottom"><div><span>DEMONSTRATION CODE</span><strong id="passCode"></strong></div><div class="barcode" aria-label="Decorative barcode"></div></div>
+      </article>
+      <p class="simulated-note">This pass is generated in your browser only. It is not a real admission ticket.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-logo" href="#top" aria-label="NØIR home"><img src="assets/images/noir-logo.png" alt="NØIR"></a><p>Beyond Reality.</p><small>© 2026 NØIR — Fictional virtual reality destination. Reservations are simulated. No real services, affiliation, or payments are provided.</small><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
